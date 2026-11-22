@@ -1,5 +1,37 @@
 ---
 ---
+@article{zhao2026plan2stream,
+  abbr={Preprint},
+  bibtex_show={true},
+  title={Plan2Stream: Real-Time Long Audio-Video Generation with Continuous Planning},
+  author={Lin Zhao and Xinru Jiang and Zhengang Li and Hyeonho Jeong and Hongwu Peng and Haoran You and Ohiremen Dibua and Yan Kang and Xue Lin and Yifan Gong},
+  journal={arXiv preprint},
+  year={2026},
+  selected={true},
+  preview={plan2stream.jpg},
+  collaboration={adobe},
+  abstract={We propose Plan2Stream, a two-stage system that continuously plans ahead of synthesis for real-time, long-horizon video and audio-video streaming. A planner produces compact visual or joint audio-visual plans at half the output resolution and frame rate. Synthesis begins as soon as the first plan chunk is ready, and each short synthesis chunk receives guidance from planned content beyond its own span throughout denoising. Training-Aligned Rolling Guidance supplies this future guidance through bounded plan windows, and Plan-Aligned RoPE keeps planning and synthesis aligned in time as those windows advance. Both stages are jointly distilled for four-step generation with a hybrid on-policy objective and trained on long self-generated rollouts, while a distributed runtime overlaps planning, synthesis and decoding. One model serves eight text-, image- and audio-conditioned tasks, streams at 58 FPS at 640x352 and 24 FPS at 960x544 on four H100 GPUs, and sustains hour-long rollouts with synchronized audio.},
+  code={https://github.com/lin-zhao-resoLve/Plan2Stream},
+  website={https://lin-zhao-resolve.github.io/Plan2Stream/}
+}
+
+
+@article{jiang2026ultraedit,
+  abbr={Preprint},
+  bibtex_show={true},
+  title={UltraEdit: Text-Guided Editing with Adaptive Coupling},
+  author={Xinru Jiang and Armand Comas and Lei Lu and Yizhou Zhao and Xi Xiao and Chenrui Ma and Xiaomeng Yang and Xiao Wang and Octavia Camps and Lin Zhao†},
+  journal={arXiv preprint},
+  year={2026},
+  selected={true},
+  preview={ultraedit.png},
+  collaboration={google},
+  abstract={We propose UltraEdit, a training-free, inversion-free text-guided editor that adaptively couples the edited region and its surroundings, enabling large structural edits while preserving unrelated content. Inside an attention-selected region, the source and target copies start from pure noise and follow an SDE reference path with a matching posterior update, so the layout can change. Outside it, editing starts later with fresh reference noise and Euler steps, so the scene stays put. Source anchoring then shares the source's keys and values and scales the edit back wherever the two copies already agree. On shape and state edits that need a new layout, UltraEdit succeeds about four times as often as FlowEdit, and it outperforms every editor reported on FiVE-Bench for video editing. Participants preferred it in blinded image and video comparisons, and the same procedure carries over to audio and 3D generators.},
+  code={https://github.com/Oshikaka/UltraEdit},
+  website={https://oshikaka.github.io/UltraEdit/}
+}
+
+
 @inproceedings{jiang2026dynamic,
   abbr={EMNLP},
   bibtex_show={true},

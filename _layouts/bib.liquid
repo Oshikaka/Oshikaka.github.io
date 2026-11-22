@@ -184,6 +184,29 @@
     <div class="periodical">
       {{ entry.note | strip }}
     </div>
+    {% if entry.collaboration %}
+      <div class="collaboration">
+        <span class="collaboration-label">In collaboration with</span>
+        {% assign collaborator_ids = entry.collaboration | split: ',' %}
+        {% for collaborator_id in collaborator_ids %}
+          {% assign collaborator_key = collaborator_id | strip %}
+          {% assign collaborator = site.data.collaborators[collaborator_key] %}
+          {% if collaborator %}
+            {% assign collaborator_logo = collaborator.logo | prepend: '/assets/img/logos/' | relative_url %}
+            <a href="{{ collaborator.url }}" title="{{ collaborator.name }}">
+              <img
+                src="{{ collaborator_logo }}"
+                alt="{{ collaborator.name }}"
+                {% if collaborator.height %}
+                  style="height: {{ collaborator.height }}"
+                {% endif %}
+                loading="lazy"
+              >
+            </a>
+          {% endif %}
+        {% endfor %}
+      </div>
+    {% endif %}
 
     <!-- Links/Buttons -->
     <div class="links">

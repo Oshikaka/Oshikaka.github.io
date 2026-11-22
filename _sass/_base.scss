@@ -794,6 +794,36 @@ footer.sticky-bottom {
         }
       }
 
+      // Same type treatment as the "In collaboration with" row in the background section.
+      .collaboration {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 0.3rem 0.9rem;
+        margin: 0.2rem 0 0.4rem;
+
+        .collaboration-label {
+          color: var(--global-text-color-light);
+          font-size: 0.75rem;
+          white-space: nowrap;
+        }
+
+        a {
+          display: inline-flex;
+          align-items: center;
+
+          &:hover {
+            text-decoration: none;
+          }
+        }
+
+        img {
+          height: 1rem;
+          width: auto;
+          max-width: 8rem;
+        }
+      }
+
       .links {
         a.btn {
           color: var(--global-text-color);

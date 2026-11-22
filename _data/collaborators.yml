@@ -1,0 +1,20 @@
+# Organizations shown as an "In collaboration with" logo row under a publication.
+# Rendered by _layouts/bib.liquid. Reference them from a bib entry with
+# `collaboration={key}`, or `collaboration={key1, key2}` for several.
+#
+# Each entry supports:
+#   name    used for the alt text and tooltip
+#   logo    file name inside assets/img/logos/
+#   url     where the logo links to
+#   height  overrides the default logo height, to even out wordmarks of different shapes
+
+adobe:
+  name: Adobe Research
+  logo: adobe.svg
+  url: https://research.adobe.com/
+
+google:
+  name: Google
+  logo: google.svg
+  url: https://research.google/
+  height: 1.15rem
