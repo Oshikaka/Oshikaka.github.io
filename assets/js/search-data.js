@@ -51,6 +51,9 @@ ninja.data = [{
           section: "News",},{id: "news-one-first-authored-paper-dynamic-hub-and-spoke-memory-for-streaming-video-understanding-was-accepted-to-findings-of-emnlp-2026",
           title: 'One first-authored paper Dynamic Hub-and-Spoke Memory for Streaming Video Understanding was accepted to...',
           description: "",
+          section: "News",},{id: "news-passed-my-ph-d-qualifying-exam-and-officially-became-a-ph-d-candidate",
+          title: 'Passed my Ph.D. qualifying exam and officially became a Ph.D. candidate 🎓!',
+          description: "",
           section: "News",},{
         id: 'social-email',
         title: 'email',
