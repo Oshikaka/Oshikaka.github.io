@@ -739,6 +739,26 @@ footer.sticky-bottom {
       .preview {
       }
 
+      .preview-link {
+        display: block;
+      }
+
+      .preview-video {
+        display: block;
+        width: 100%;
+        aspect-ratio: 16 / 9;
+        object-fit: cover;
+        background: #0b0a14;
+        transition:
+          transform 0.25s ease,
+          box-shadow 0.25s ease;
+      }
+
+      .preview-link:hover .preview-video {
+        transform: translateY(-2px);
+        box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+      }
+
       .abbr {
         margin-bottom: 0.5rem;
 
