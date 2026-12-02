@@ -739,6 +739,14 @@ footer.sticky-bottom {
       .preview {
       }
 
+      // slightly larger thumbnails than the default col-sm-2 (16.7%); the text column keeps col-sm-8
+      @media (min-width: 576px) {
+        .row > .abbr {
+          flex: 0 0 21%;
+          max-width: 21%;
+        }
+      }
+
       .preview-link {
         display: block;
       }
